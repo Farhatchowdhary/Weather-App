@@ -1,0 +1,78 @@
+* {
+    margin: 0%;
+    padding: 0;
+
+}
+
+
+.page {
+    background-color: maroon;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://www.pixelstalk.net/wp-content/uploads/2016/07/Weather-Image-HD.jpg');
+}
+
+.weather__temp {
+    color: white;
+    font-size: 20px;
+    /* margin-right: 55px; */
+    line-height: 36px;
+}
+
+.weather__location {
+    color: white;
+    font-size: 17px;
+    /* margin-right: 54px; */
+}
+
+.weather__time-Date {
+    font-size: 15px;
+}
+
+.weather_mist {
+    color: white;
+    font-size: 15px;
+    margin-left: 4px;
+}
+
+
+
+.weather_condition {
+  opacity: 0.8; 
+  color: white; 
+  /* margin-right: 92px; */
+}
+
+.search_area {
+    width: 170px;
+    height: 25px;
+    border-radius: 5px;
+}
+
+nav {
+    height: 80px;
+}
+
+.submit {
+    width: 125px;
+    height: 30px;
+    border-radius: 8px;
+}
+
+.submit:hover {
+    opacity: 0.8;
+}
+
+.search__buttons {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
